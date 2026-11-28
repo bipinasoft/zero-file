@@ -1,0 +1,74 @@
+{
+  "Trust Indigo": {
+    "hex": "#1B2A5E",
+    "rgb": [
+      27,
+      42,
+      94
+    ],
+    "use": "Logo, headings"
+  },
+  "Refund Green": {
+    "hex": "#0E9F6E",
+    "rgb": [
+      14,
+      159,
+      110
+    ],
+    "use": "Tick, buttons"
+  },
+  "Deep Green": {
+    "hex": "#0B7A55",
+    "rgb": [
+      11,
+      122,
+      85
+    ],
+    "use": "Green text on white"
+  },
+  "Light Green": {
+    "hex": "#2BD196",
+    "rgb": [
+      43,
+      209,
+      150
+    ],
+    "use": "Tick on dark backgrounds"
+  },
+  "Saffron": {
+    "hex": "#F5A524",
+    "rgb": [
+      245,
+      165,
+      36
+    ],
+    "use": "CA help, badges"
+  },
+  "Ink": {
+    "hex": "#101828",
+    "rgb": [
+      16,
+      24,
+      40
+    ],
+    "use": "Body text"
+  },
+  "Slate": {
+    "hex": "#475467",
+    "rgb": [
+      71,
+      84,
+      103
+    ],
+    "use": "Secondary text"
+  },
+  "Mist": {
+    "hex": "#F6F7F9",
+    "rgb": [
+      246,
+      247,
+      249
+    ],
+    "use": "Backgrounds"
+  }
+}

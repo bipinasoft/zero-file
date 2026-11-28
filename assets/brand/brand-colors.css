@@ -1,0 +1,10 @@
+:root {
+  --zf-trust-indigo: #1B2A5E; /* Logo, headings */
+  --zf-refund-green: #0E9F6E; /* Tick, buttons */
+  --zf-deep-green: #0B7A55; /* Green text on white */
+  --zf-light-green: #2BD196; /* Tick on dark backgrounds */
+  --zf-saffron: #F5A524; /* CA help, badges */
+  --zf-ink: #101828; /* Body text */
+  --zf-slate: #475467; /* Secondary text */
+  --zf-mist: #F6F7F9; /* Backgrounds */
+}
